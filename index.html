@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang=en>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Btop++ Overview</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="pageTitle">
+            <h1>Btop++ Overview</h1>
+        </header>
+        <nav>
+            <h2>Table of Contents</h2>
+            <ul>
+                <li><a href="#introduction">Introduction</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#systemResources">System Resources</a></li>
+                <li><a href="#processes">Processes</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+        </nav>
+        <main>
+            <!-- <h2 id="introduction">Introduction</h2> -->
+            <h2 id="introduction">What is Btop++?</h2>
+            <ul>
+                <li>Btop++ is a terminal-based resource monitor for Linux</li>
+                <li>Think of it as the Linux equivalent of the Task Manager</li>
+                <li>You can use Btop++ to monitor your system resources live, and manage processes</li>
+                <li>It is a very advanced resource monitor with lots of features, but we will only go over the basics here</li>
+                <li style="font-weight: bolder;">Warning: This guide assumes the reader has a basic understanding of Linux</li>
+            </ul>
+            <img src="images/btop.png" alt="an image of btop++">
+            <h2 id="features">Features</h2>
+            <ul>
+                <li>Watch your system resouce usage live</li>
+                <li>Kill frozen process</li>
+                <li>Get more info on a process</li>
+            </ul>
+            <h2 id="systemResources">System Resources</h2>
+            <ul>
+                <li>
+                    Here, you can see all your resources your system is using here
+                    <ol>
+                        <li style="color: red;">CPU</li>
+                        <li style="color: green;">GPU</li>
+                        <li style="color: blue;">RAM</li>
+                        <li style="color: yellow;">Disks</li>
+                        <li style="color: magenta;">Network</li>
+                    </ol>
+                    <br>
+                    <img src="images/btopList.png" alt="an image depicting the layout of btop++">
+                </li>
+            </ul>
+            
+            <h2 id="processes">Processes</h2>
+            <ul>
+                <li>
+                    You can use btop++ to view processes, how much resources a process uses, and end frozen processes
+                </li>
+                <li>
+                    <h3>Sorting</h3>
+                    <ol>
+                        <li>Press the E key to change the process list to non-tree mode</li>
+                        <li>
+                            Use the left/right arrow keys to sort between different filters. Some you can sort by are
+                            <ul>
+                                <li>CPU</li>
+                                <li>Memory</li>
+                                <li>Name</li>
+                                <li>Command</li>
+                                <li>And more</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <br>
+                    <img src="images/btopProcesses.png" alt="">
+                </li>
+                <li>
+                    <h3>Killing and Terminating</h3>
+                    <ul>
+                        <li>If a process is hanging, you can kill it, or terminate it using btop++</li>
+                        <li><span style="font-weight: bolder;">Terminating: </span>Telling a process nicely to quit, and to clean up after itself</li>
+                        <li><span style="font-weight: bolder;">Killing: </span>Telling a process to quit now, without cleaning up after itself</li>
+                    </ul>
+                    <ol>
+                        <li>
+                            Use the up/down arrow keys to select the process that is hanging
+                            <ul>
+                                <li>It may be hepful to sort by name, or press the F key to search instead of scrolling</li>
+                            </ul>
+                        </li>
+                        <li>
+                            Once you have the process selected, press the T key to terminate the process
+                        </li>
+                        <li>
+                            If that doesn't work, press SHIFT + K to kill the process
+                            <ul>
+                                <li>It is always better to try to terminate a process first, as that allows the process to try to clean up after itself</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <br>
+                    <img src="images/btopKill.png" alt="">
+                </li>
+            </ul>
+            <h2 id="conclusion">Conclusion</h2>
+            <ul>
+                <li>Btop++ is a powerful tool</li>
+                <li>You can use it to view resource usage, or stop hanging processes</li>
+                <li>Thank you for reading this tutorial, I hope it helped!</li>
+            </ul>
+        </main>
+        <footer>
+            <span style="display: inline-block; transform: scaleX(-1);">&copy</span> Jesse Stoltz
+        </footer>
+    </body>
+</html>
